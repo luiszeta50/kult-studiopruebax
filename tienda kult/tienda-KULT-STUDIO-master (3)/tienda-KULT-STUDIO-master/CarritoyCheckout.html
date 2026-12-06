@@ -1,0 +1,455 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>KULT STUDIO // LAB - Pasarela de Pago</title>
+    <!-- Ruta corregida para tu estructura de carpetas -->
+    <link rel="stylesheet" href="css/CarritoyCheckout.css">
+</head>
+<body>
+
+<!-- CABECERA DE LA TIENDA -->
+<header class="site-header">
+    <div class="header-container">
+        <div class="logo">KULT <span class="logo-sub">STUDIO // LAB</span></div>
+        <nav class="nav-links">
+            <a href="index.html">Colección</a>
+            <a href="fichadeproductos.html">Novedades</a>
+            <a href="#">Gráficas</a>
+            <a href="#">Oversized</a>
+            <a href="#">Tienda</a>
+        </nav>
+        <div class="header-right">
+            <span class="search-icon">🔍 Buscar prendas...</span>
+            <span class="cart-status">Cart <span class="cart-count">02</span></span>
+        </div>
+    </div>
+    <div class="secure-bar">
+        ■ PASARELA DE PAGO SEGURA // V.4.02 <span class="session-id">SESIÓN ID: #KXT-99216</span>
+        <div class="steps-indicator">
+            <span>01 Identificación</span>
+            <span class="active-step">02 Logística & Pago</span>
+            <span>03 Confirmación</span>
+        </div>
+    </div>
+</header>
+
+<!-- CONTENEDOR PRINCIPAL -->
+<main class="checkout-layout">
+
+    <!-- COLUMNA IZQUIERDA: FORMULARIOS DE PAGO Y ENVÍO -->
+    <section class="forms-column">
+
+        <!-- Bloque de Pago Rápido Express -->
+        <div class="express-checkout-box">
+            <span class="express-label">⚡ Pago Rápido Express</span>
+            <div class="express-buttons">
+                <button class="btn-express"> Apple Pay</button>
+                <button class="btn-express">G-Pay</button>
+                <button class="btn-express">PayPal</button>
+            </div>
+        </div>
+
+        <!-- Sección 01: Datos de Entrega -->
+        <div class="form-section-card">
+            <h2 class="section-title"><span class="step-num">01</span> Datos de Entrega y Envío</h2>
+            <div class="form-grid">
+                <div class="input-wrapper full-width">
+                    <label>Correo Electrónico (Recepción de Factura & Tracking)</label>
+                    <input type="email" value="alex.vanguard@kult-archive.net" placeholder="correo@ejemplo.com">
+                </div>
+                <div class="input-wrapper">
+                    <label>Nombre</label>
+                    <input type="text" value="Alejandro" placeholder="Tu nombre">
+                </div>
+                <div class="input-wrapper">
+                    <label>Apellidos</label>
+                    <input type="text" value="García Soler" placeholder="Tus apellidos">
+                </div>
+                <div class="input-wrapper full-width">
+                    <label>Dirección de Entrega</label>
+                    <input type="text" value="Calle 85 # 11-53, Chapinero" placeholder="Dirección completa, apto, bloque">
+                </div>
+                <div class="input-wrapper">
+                    <label>Departamento / Región</label>
+                    <input type="text" value="Cundinamarca / Bogotá" placeholder="Estado o Departamento">
+                </div>
+                <div class="input-wrapper">
+                    <label>Ciudad / Municipio</label>
+                    <input type="text" value="Bogotá D.C." placeholder="Ciudad">
+                </div>
+                <div class="input-wrapper">
+                    <label>País / Territorio</label>
+                    <input type="text" value="Colombia (CO)" placeholder="País">
+                </div>
+                <div class="input-wrapper">
+                    <label>Celular (Para Notificaciones SMS / WhatsApp)</label>
+                    <input type="tel" value="+57 310 448 2090" placeholder="Número de móvil">
+                </div>
+            </div>
+        </div>
+
+        <!-- Sección 02: Logística de Envío -->
+        <div class="form-section-card">
+            <h2 class="section-title"><span class="step-num">02</span> Logística de Envío</h2>
+
+            <div class="shipping-method active">
+                <div class="method-details">
+                    <span class="method-name">Envío Estándar Nacional (2-4 Días Hábiles)</span>
+                    <p class="method-description">Envío gratis a toda Colombia con guía de rastreo y firma electrónica de entrega.</p>
+                </div>
+                <span class="method-badge badge-free">Gratis</span>
+            </div>
+
+            <div class="shipping-method">
+                <div class="method-details">
+                    <span class="method-name">Courier Express Prioritario (Mismo Día / 24h)</span>
+                    <p class="method-description">Entrega express prioritaria motorizada antes de las 19:00 garantizada.</p>
+                </div>
+                <span class="method-price">$18.000 COP</span>
+            </div>
+        </div>
+
+        <!-- Sección 03: Medios de Pago -->
+        <div class="form-section-card">
+            <h2 class="section-title"><span class="step-num">03</span> Medios de Pago Seguros</h2>
+
+            <div class="payment-tabs">
+                <button class="tab-btn">PSE Débito</button>
+                <button class="tab-btn active">Tarjetas Cr/Db</button>
+                <button class="tab-btn">Nequi / Daviplata</button>
+                <button class="tab-btn">Addi (3 Cuotas)</button>
+            </div>
+
+            <div class="form-grid">
+                <div class="input-wrapper full-width">
+                    <label>Número de Tarjeta</label>
+                    <input type="text" value="4532 •••• •••• 8821" placeholder="0000 0000 0000 0000">
+                </div>
+                <div class="input-wrapper">
+                    <label>Caducidad (MM/AA)</label>
+                    <input type="text" value="11/27" placeholder="MM/AA">
+                </div>
+                <div class="input-wrapper">
+                    <label>CVC / CVV</label>
+                    <input type="password" value="923" placeholder="000">
+                </div>
+                <div class="input-wrapper full-width">
+                    <label>Nombre del Titular de la Tarjeta</label>
+                    <input type="text" value="ALEJANDRO GARCÍA SOLER" placeholder="Como aparece en la tarjeta">
+                </div>
+            </div>
+
+            <div class="payment-disclaimer">
+                <span>⚡ Paga en 3 cuotas mensuales de $146.400 COP sin interés ni papeleos.</span>
+            </div>
+        </div>
+
+        <!-- Footer de Confianza -->
+        <div class="trust-footer">
+            <div>🔒 Pago Encriptado SSL 256-Bit</div>
+            <div>🛡️ Garantía de Devolución 30 Días</div>
+        </div>
+
+        <script src="js/carritoycheckout.js"></script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <footer class="kult-footer-wrapper">
+            <div class="kult-f-container">
+
+                <!-- BLOQUE SUPERIOR: SUBSCRIBE TO DROP 05 -->
+                <div class="kult-f-newsletter">
+                    <div class="kult-f-nl-left">
+                        <span class="kult-f-eyebrow kult-f-mono">[EARLY ACCESS // PROTOCOL]</span>
+                        <h2 class="kult-f-nl-title">SUBSCRIBE TO DROP 05</h2>
+                        <p class="kult-f-nl-desc">
+                            Receive private cryptographic access keys 15 minutes before global public releases.<br>
+                            Guaranteed zero marketing fluff.
+                        </p>
+                    </div>
+
+                    <form class="kult-f-nl-form" onsubmit="kultHandleDropKey(event)">
+                        <input type="email" id="kult-drop-email" class="kult-f-nl-input kult-f-mono" placeholder="ENTER EMAIL IDENTIFIER" required>
+                        <button type="submit" class="kult-f-nl-btn kult-f-mono">GET KEY</button>
+                    </form>
+                </div>
+
+                <!-- BLOQUE CENTRAL: 4 COLUMNAS -->
+                <div class="kult-f-main">
+                    <!-- Columna 1: Marca -->
+                    <div>
+                        <h3 class="kult-f-brand">KULT <span class="kult-f-mono">STUDIO</span></h3>
+                        <p class="kult-f-brand-desc">
+                            Operating at the intersection of raw subcultural brutalism, high-density silkscreen manipulation, and heavy architectural cuts. Every collection is numbered, archived, and never reprinted.
+                        </p>
+                        <div class="kult-f-badges kult-f-mono">
+                            <span class="kult-f-badge-neon">TIENDA OFICIAL COLOMBIA</span>
+                            <span class="kult-f-badge-gray">100% ORGANIC</span>
+                        </div>
+                    </div>
+
+                    <!-- Columna 2: Catalogue -->
+                    <div>
+                        <h4 class="kult-f-col-title kult-f-mono">CATALOGUE</h4>
+                        <ul class="kult-f-links">
+                            <li><a href="#">All Garments</a></li>
+                            <li><a href="#">New Releases</a></li>
+                            <li><a href="#">Graphic Heavy</a></li>
+                            <li><a href="#">Boxy &amp; Oversized</a></li>
+                            <li><a href="#">Colección Completa</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Columna 3: Client Relations -->
+                    <div>
+                        <h4 class="kult-f-col-title kult-f-mono">CLIENT RELATIONS</h4>
+                        <ul class="kult-f-links">
+                            <li><a href="#">Order Tracking</a></li>
+                            <li><a href="#">Garment Spec &amp; Sizing</a></li>
+                            <li><a href="#">Worldwide Logistics</a></li>
+                            <li><a href="#">Customer Care</a></li>
+                            <li><a href="#">Terms of Artifact Sale</a></li>
+                        </ul>
+                    </div>
+
+                    <!-- Columna 4: Network -->
+                    <div>
+                        <h4 class="kult-f-col-title kult-f-mono">NETWORK</h4>
+                        <ul class="kult-f-links">
+                            <li><a href="#"><span class="kult-f-mono">INSTAGRAM</span> <span class="kult-f-ext kult-f-mono">[EXT]</span></a></li>
+                            <li><a href="#"><span class="kult-f-mono">DISCORD ARCHIVE</span> <span class="kult-f-ext kult-f-mono">[EXT]</span></a></li>
+                            <li><a href="#"><span class="kult-f-mono">SPOTIFY TRANSMISSIONS</span> <span class="kult-f-ext kult-f-mono">[EXT]</span></a></li>
+                            <li><a href="#">Editorial &amp; Manifestos</a></li>
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- BLOQUE INFERIOR: COPYRIGHT & SEGURIDAD -->
+                <div class="kult-f-bottom kult-f-mono">
+                    <div class="kult-f-copy">
+                        <span class="kult-f-dot"></span>
+                        <span>2024 KULT STUDIO INC.</span>
+                        <span>•</span>
+                        <span>ALL RIGHTS RESERVED</span>
+                        <span>•</span>
+                        <span class="kult-f-copy-highlight">TIENDA OFICIAL COLOMBIA</span>
+                    </div>
+
+                    <div class="kult-f-security">
+                        <div class="kult-f-sec-box">
+                            <span class="kult-f-lock">🔒</span>
+                            <span>256-BIT ENCRYPTION</span>
+                        </div>
+                        <div class="kult-f-sec-box">
+                            <span>VISA // MC // STRIPE</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </footer>
+
+
+
+
+
+
+
+
+
+
+
+    </section>
+
+
+
+    <aside class="kult-summary-panel">
+        <!-- ENCABEZADO -->
+        <div class="kult-header">
+            <div class="kult-header-left">
+                <h2 class="kult-header-title">RESUMEN DEL PEDIDO</h2>
+                <span id="kult-count-badge" class="kult-badge-count kult-mono">2 ARTÍCULOS</span>
+            </div>
+            <button type="button" class="kult-btn-edit kult-mono" onclick="kultResetCart()">[EDITAR]</button>
+        </div>
+
+
+
+
+
+        <!-- LISTA DE PRODUCTOS EN HTML DIRECTO -->
+        <div id="kult-items-container">
+            <!-- Producto 1 -->
+            <div class="kult-item-card" id="kult-card-1">
+                <div class="kult-item-img">
+                    <img src="../img/imagec7.jpg" alt="Neo-Tokyo Acid Wash Tee">
+                    <span class="kult-gsm-tag kult-mono">420 GSM</span>
+                </div>
+                <div class="kult-item-info">
+                    <div>
+                        <div class="kult-item-top">
+                            <h3 class="kult-item-name">NEO-TOKYO ACID WASH TEE</h3>
+                            <button type="button" class="kult-btn-remove" onclick="kultRemoveCard(1)">✕</button>
+                        </div>
+                        <div class="kult-item-meta kult-mono">TALLA: <strong>L</strong> &nbsp;•&nbsp; COLOR: <strong>GRAFITO</strong></div>
+                        <div class="kult-item-drop kult-drop-neon kult-mono">EDICIÓN LIMITADA: 89/150</div>
+                    </div>
+                    <div class="kult-item-bottom">
+                        <div class="kult-qty-box kult-mono">
+                            <button type="button" class="kult-qty-btn" onclick="kultStepQty(1, -1)">−</button>
+                            <span class="kult-qty-val" id="kult-qty-1">1</span>
+                            <button type="button" class="kult-qty-btn" onclick="kultStepQty(1, 1)">+</button>
+                        </div>
+                        <span class="kult-item-price">$249.000 COP</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Producto 2 -->
+            <div class="kult-item-card" id="kult-card-2">
+                <div class="kult-item-img">
+                    <img src="../img/image002.jpg" alt="System Crash Oversized Tee">
+                    <span class="kult-gsm-tag kult-mono">380 GSM</span>
+                </div>
+                <div class="kult-item-info">
+                    <div>
+                        <div class="kult-item-top">
+                            <h3 class="kult-item-name">SYSTEM CRASH OVERSIZED TEE</h3>
+                            <button type="button" class="kult-btn-remove" onclick="kultRemoveCard(2)">✕</button>
+                        </div>
+                        <div class="kult-item-meta kult-mono">TALLA: <strong>M</strong> &nbsp;•&nbsp; COLOR: <strong>NEGRO OBSIDIANA</strong></div>
+                        <div class="kult-item-drop kult-drop-gray kult-mono">DROP 04 // OFICIAL</div>
+                    </div>
+                    <div class="kult-item-bottom">
+                        <div class="kult-qty-box kult-mono">
+                            <button type="button" class="kult-qty-btn" onclick="kultStepQty(2, -1)">−</button>
+                            <span class="kult-qty-val" id="kult-qty-2">1</span>
+                            <button type="button" class="kult-qty-btn" onclick="kultStepQty(2, 1)">+</button>
+                        </div>
+                        <span class="kult-item-price">$239.000 COP</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+        <!-- CUPÓN -->
+        <div class="kult-coupon-section">
+            <label class="kult-coupon-label kult-mono" for="kult-coupon-input">CÓDIGO DE DESCUENTO // CUPÓN PROMOCIONAL</label>
+            <div class="kult-coupon-row">
+                <input type="text" id="kult-coupon-input" class="kult-coupon-input kult-mono" value="STREET10" placeholder="INGRESA TU CÓDIGO">
+                <button type="button" class="kult-coupon-apply kult-mono" onclick="kultApplyCoupon()">APLICAR</button>
+            </div>
+            <div id="kult-coupon-banner" class="kult-coupon-active kult-mono">
+                <span id="kult-coupon-text" class="kult-coupon-active-text">☑ CÓDIGO ACTIVO: STREET10 (-10% EXTRA DROP)</span>
+                <button type="button" class="kult-coupon-remove kult-mono" onclick="kultRemoveCoupon()">QUITAR</button>
+            </div>
+        </div>
+
+        <!-- DESGLOSE -->
+        <div class="kult-breakdown kult-mono">
+            <div class="kult-row">
+                <span class="kult-text-muted">SUBTOTAL PRODUCTOS</span>
+                <span id="kult-subtotal">$488.000 COP</span>
+            </div>
+            <div class="kult-row">
+                <span id="kult-discount-label" class="kult-text-neon">🏷 DESCUENTO 'STREET10' (-10%)</span>
+                <span id="kult-discount-val" class="kult-text-neon">-$48.800 COP</span>
+            </div>
+            <div class="kult-row">
+                <span class="kult-text-muted">ENVÍO ESTÁNDAR NACIONAL</span>
+                <span class="kult-text-neon">GRATIS</span>
+            </div>
+            <div class="kult-row">
+                <span class="kult-text-muted">IMPUESTOS (19% IVA INCLUIDO)</span>
+                <span id="kult-taxes" class="kult-text-muted">$69.800 COP</span>
+            </div>
+        </div>
+
+
+
+
+
+
+
+                <!-- TOTAL FINAL -->
+                <div class="kult-total-box">
+                    <div class="kult-total-left">
+                        <h4>TOTAL FINAL</h4>
+                        <p class="kult-mono">TODAS LAS TASAS Y<br>ENVÍO INCLUIDOS</p>
+                    </div>
+                    <div class="kult-total-right">
+                        <span id="kult-total-main" class="kult-total-amount">$439.200</span>
+                        <span class="kult-total-cop">COP</span>
+                        <span id="kult-installments" class="kult-installments kult-mono">O 3 CUOTAS DE $146.400 COP CON ADDI</span>
+                    </div>
+                </div>
+
+                <!-- BOTÓN PAGAR -->
+                <button type="button" class="kult-btn-checkout" onclick="alert('Procesando pago por ' + document.getElementById('kult-total-main').innerText + ' COP')">
+                    <span id="kult-btn-text">FINALIZAR COMPRA /<br>PAGAR PEDIDO ($439.200 COP)</span>
+                    <strong>→</strong>
+                </button>
+
+                <!-- TÉRMINOS Y CERTIFICADO -->
+                <p class="kult-terms kult-mono">
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="kult-legal-footer">
+            <p class="kult-terms-text">
+                AL CONFIRMAR EL PEDIDO ACEPTAS LOS <a href="#">TÉRMINOS DE VENTA Y COMPRA</a> Y LA RESERVA DE STOCK POR 15 MIN.
+            </p>
+
+            <div class="kult-authenticity-card">
+                <!-- Ícono vectorizado de caja en verde neón -->
+                <svg class="kult-box-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="square" stroke-linejoin="miter">
+                    <rect x="3" y="4" width="18" height="4"></rect>
+                    <path d="M5 8v11h14V8"></path>
+                    <line x1="10" y1="12" x2="14" y2="12"></line>
+                </svg>
+
+                <p class="kult-authenticity-text">
+                    PRENDAS CONFECCIONADAS EN TIRADAS CERRADAS DE TALLER ARTESANAL. CADA PAQUETE INCLUYE CERTIFICADO DE AUTENTICIDAD SERIADA NUMERADA A MANO.
+                </p>
+            </div>
+    </div> <!-- Cierre de kult-legal-footer -->
+    </aside> <!-- Cierre de kult-summary-panel -->
+</main> <!-- Cierre de checkout-layout -->
+
+</body>
+</html>
+
+
+
+
+
